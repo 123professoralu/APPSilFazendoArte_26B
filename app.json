@@ -4,13 +4,11 @@
     "slug": "appSilFazendoArte",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/adaptive-icon2.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#CB87F9"
+      "image": "./assets/adaptive-icon2.png"
     },
     "ios": {
       "supportsTablet": true

@@ -42,7 +42,7 @@ export default function Sobre() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#9900CC',
+    backgroundColor: '#6c5491',
     paddingHorizontal:16,
   },
   texto:{

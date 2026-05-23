@@ -20,6 +20,9 @@ function MenuProdutos(){
   return <TelaProduto {...ListaProdutos}/>
 }
 
+/*Menu Perfil */
+import TelaPerfil from './telas/Perfil'
+
 //MENU - BOTTOM TABS
 const Tab = createBottomTabNavigator();
 
@@ -39,13 +42,13 @@ function Menu(){
                 return <Ionicons name={iconName} size={size} color={color}/>
               },
               headerShown: false,
-              tabBarActiveTintColor: 'purple',
+              tabBarActiveTintColor: '#650086',
               tabBarInactiveTintColor: 'gray',
             })}
           >
             <Tab.Screen name="Sobre" component={TelaSobre}/>
             <Tab.Screen name="Produtos" component={MenuProdutos}/>
-            <Tab.Screen name="Perfil" component={TelaSobre}/>
+            <Tab.Screen name="Perfil" component={TelaPerfil}/>
         </Tab.Navigator>
 }
 
